@@ -14,11 +14,13 @@
 # import sys
 # sys.path.insert(0, os.path.abspath('.'))
 
+from datetime import date
+
 
 # -- Project information -----------------------------------------------------
 
 project = 'Linux 常用 C 函数参考手册'
-copyright = '2018-2025, 人人都懂物联网 GetIoT.tech'
+copyright = f'2018-{date.today().year}, 人人都懂物联网 GetIoT.tech'
 author = '阿基米东'
 
 # The full version, including alpha/beta/rc tags
@@ -124,7 +126,7 @@ html_meta_keywords = 'C语言函数,C语言参考手册,Linux C函数,C语言教
 
 # 网站作者和版权信息
 html_meta_author = '阿基米东'
-html_meta_copyright = '2018-2025, 人人都懂物联网 GetIoT.tech'
+html_meta_copyright = copyright
 
 # 网站语言和编码
 html_meta_language = 'zh-CN'
